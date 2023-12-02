@@ -1,4 +1,4 @@
-# Judul Project PSD
+# Project PSD
 Proyek ini bertujuan untuk mengidentifikasi apakah tingkat kemandirian belajar dan kemampuan pengelolaan waktu siswa memiliki pengaruh terhadap kinerja akademik mereka selama masa mitigasi Covid-19 di Yogyakarta, Indonesia.
 
 ## Identifikasi Masalah
